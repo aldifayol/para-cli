@@ -1,13 +1,13 @@
 # para
 
-A lightweight Rust CLI for managing a **symlink-based PARA** workspace (`Projects`, `Areas`, `Resources`, `Archives`) without moving your existing repositories or files.
+A lightweight Rust CLI for managing a **symlink-based PARA** workspace (`01-Projects`, `02-Areas`, `03-Resources`, `04-Archives`) without moving your existing repositories or files.
 
 > **Status:** Scaffolding / Design phase — currently dogfooding `~/PARA/` manually before implementing features.
 
 ## Planned Commands
 
 ```text
-para init                               # Scaffold ~/PARA/{Projects,Areas,Resources,Archives}
+para init                               # Scaffold ~/PARA/{01-Projects,02-Areas,03-Resources,04-Archives}
 para add <path> <category> [--name ...] # Create a symlink in PARA (supports nested areas)
 para mv <name> <new-category>           # Move a symlink between PARA categories
 para rm <name>                          # Safely unlink without touching target files
