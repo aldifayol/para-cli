@@ -13,7 +13,7 @@
 
 ## Scope for v0.1 (MVP)
 
-1. `para init` — create `Projects`, `Areas`, `Resources`, `Archives` under `$PARA_HOME` (default `~/PARA`).
+1. `para init` — create `01-Projects`, `02-Areas`, `03-Resources`, `04-Archives` under `$PARA_HOME` (default `~/PARA`).
 2. `para add <target> <category> [--name <alias>]` — create symlink (support nested paths like `Areas/branding`).
 3. `para mv <name> <new-category>` — move symlink across categories.
 4. `para rm <name>` — unlink symlink only.
